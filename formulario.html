@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<style> 
+    .cuerpo{
+        background-color: antiquewhite;
+    }
+    .titule1{
+        color: brown;
+        font-family: Arial, Helvetica, sans-serif;
+
+    }
+  
+</style>
+<body class="cuerpo">
+
+    <h1 class="titule1">Formulario de informacion</h1>
+    <form action="formulario.php" method="POST" enctype="multipart/form-data">
+    <fieldset class="hola">
+        <legend>Sus Datos</legend>
+        <label>Nombre y apellidos</label><input name="Nombre y apellidos" type="text" maxlength="50">
+        <br><br>
+        <label>Contraseña</label><input name="Contraseña" type="password" 
+        maxlength="8">
+        <br><br>
+        <label>Usuario</label><input name="Usuario" type="text" id="Usuario" value="anonimo" disabled>
+        <br>
+
+
+        <br>
+        <label>Nivel:</label>
+        <br>
+
+        <br>
+         <input name="Nivel" type="radio" value="P" >Profesional
+         <br>
+
+         <br>
+         <input name="Nivel" type="radio" value="A" checked >Avanzado
+         <br>
+
+         <br>
+         <input name="Nivel" type="radio" value="Pi" >Principiante
+    </fieldset>
+    <br>
+    <label>Nacionalidad: </label><select name="nacionalidad">
+        
+        <option value="esp" selected>España</option>
+        <option value="por">Portugal</option>
+        <option value="fr">Francia</option>
+    </select>
+    <br>
+<br>
+    <br>
+    <label>Descripción </label><textarea name="Descripción" rows="5"
+    cols="30"> </textarea>
+    <br>
+    <br>
+    <input type="checkbox" name="Deseo" checked>Deseo recibir informacion sobre novedades y ofertas
+    <br><br>
+    <input type="checkbox" name="Declaro">Declaro haber leido y aceptar las condiciones generales del programa y la normativa sobre proteccion de datos
+    <br>
+    <br>
+    <br>
+    <label for="Adjuntar">Adjuntar foto:</label><input type="submit"value ="Seleccionar archivos">Ningun archivo seleccionado
+    <br>
+    <br>
+    <br>
+    <button type="submit">Enviar</button>
+  <button type="reset">Borrar datos</button>
+    </form>
+
+</body>
+
+</html>
